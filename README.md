@@ -1,2 +1,2 @@
 # pamii-yasmim-nappi
-Programação de Aplicações Mobile II por Prof. João Siles &amp; Najara Cardoso. 
+Programação de Aplicações Mobile Ⅱ por Prof. João Siles &amp; Najara Cardoso. 
